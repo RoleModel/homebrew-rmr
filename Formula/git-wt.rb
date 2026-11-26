@@ -1,8 +1,8 @@
 class GitWt < Formula
   desc "Typed, provisioned git worktrees for Rails apps"
   homepage "https://github.com/OutlawAndy/git-wt"
-  url "https://github.com/OutlawAndy/git-wt/archive/refs/tags/v0.3.0.tar.gz"
-  sha256 "c0e00f32a328f218bac3fd22cd968fa2af262071951dfc31832dce59ef3e6882"
+  url "https://github.com/OutlawAndy/git-wt/archive/refs/tags/v0.3.1.tar.gz"
+  sha256 "34a056bc1cb4cca26e46201d4bbc976ec0448a5f9e863ad33ccb880b9bdeee69"
   license "MIT"
 
   def install
